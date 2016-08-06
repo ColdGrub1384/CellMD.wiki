@@ -1,6 +1,12 @@
 CellMD has a button to clear the log, if you type the command `clear`, the UITextView with the log will empty.
 
 ```swift
+       @IBAction func clear(sender: AnyObject) {
+        logtext.text = ""
+       }
+```
+
+```swift
    @IBAction func sendcommand(sender: AnyObject) {
         
         if quickcmd.text == "clear" || quickcmd.text == "clear;" {
