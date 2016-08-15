@@ -1,4 +1,3 @@
-#Sudo
 
 You can [install](https://cydia.saurik.com/package/sudo/) sudo to root privileges.
 
